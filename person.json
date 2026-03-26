@@ -1,0 +1,55 @@
+{
+  "person": [
+    {
+      "name": "jojosds",
+      "email": "jojossdws@gmail.com",
+      "id": "s-HtM3XTQqE"
+    },
+    {
+      "name": "Woko lorang",
+      "email": "wokolorang@gmail.com",
+      "id": "p9SigWjlJ34"
+    },
+    {
+      "name": "gohan",
+      "email": "gohan@ag",
+      "id": "pF3Ccjp03W4"
+    },
+    {
+      "name": "kevin perk",
+      "email": "kevinpork@gmail.com",
+      "id": "u3FNDomPJt4"
+    },
+    {
+      "name": "kevin asw",
+      "email": "kevinasw@gmail.com",
+      "id": "Cjv5MJmbfeY"
+    },
+    {
+      "name": "gohan",
+      "email": "gohan@gmail.com",
+      "id": "i_LFv9EJUS0"
+    },
+    {
+      "name": "Woko",
+      "email": "woko@gmail.com",
+      "id": "K00IlmoiCnM"
+    },
+    {
+      "name": "Wokogf",
+      "email": "wogfko@gmail.com",
+      "id": "i2qgJyvklUg"
+    },
+    {
+      "name": "Wokogffg",
+      "email": "wokogg@gmail.com",
+      "id": "bncWGBerqA4"
+    },
+    {
+      "name": "jojopp",
+      "email": "jojppo@gmail.com",
+      "id": "jOvK1JIolGk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
